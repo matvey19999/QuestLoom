@@ -5,7 +5,7 @@
 ## Publish your first quest
 
 1. Start a test world with Forge 14.23.5.2860 and the same QuestLoom JAR on the client and server. Back up the world and `config/veilquests` before updating an existing pack.
-2. Open the quest book with Grave or `/veilquests`. Server permission level 4 is required for editing. Ordinary players cannot save edits.
+2. Open the quest book with Grave or `/questloom`. Server permission level 4 is required for editing. Ordinary players cannot save edits.
 3. Choose a branch, enter the editor and create a quest. Pick an item icon and enter English and Russian titles. IDs are automatic. The local dictionary uses installed translations. Ctrl+T translates the focused field. Check the result manually, especially for full sentences.
 4. Choose **Objectives**. Collect checks inventory, Craft requires taking the output of a 3×3 crafting table, and Break counts confirmed block breaks. All objectives must be met. For example, combine breaking four logs and keeping four logs to teach both actions.
 5. Pick prerequisites from this branch or other branches. Drag the saved quest in the tree to place it. A quest can have 12 prerequisites, 16 objectives and 12 reward entries.

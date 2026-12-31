@@ -4,7 +4,7 @@
 
 **A branching quest book for Minecraft 1.12.2** · Forge 14.23.5.2860 · Java 8
 
-[Download 0.3.0](https://github.com/matvey19999/QuestLoom/releases/tag/v0.3.0) · [Русская версия](README-RU.md) · [Server guide](docs/ADMIN.md) · [Changelog](CHANGELOG.md)
+[Download 0.3.1](https://github.com/matvey19999/QuestLoom/releases/tag/v0.3.1) · [Русская версия](README-RU.md) · [Server guide](docs/ADMIN.md) · [Changelog](CHANGELOG.md)
 
 Start with four logs. Follow the crafting table toward your first stone tools, or branch off to gather food. QuestLoom shows where each route leads, what you still need and which reward is waiting at the end.
 
@@ -12,7 +12,7 @@ Start with four logs. Follow the crafting table toward your first stone tools, o
 
 ## For players
 
-- Press **Grave** (the key below Esc), type `/veilquests`, or right-click the quest book. Craft one with a book and a sheet of paper in any arrangement. You can rebind the key in Controls.
+- Press **Grave** (the key below Esc), type `/questloom`, or right-click the quest book. Craft one with a book and a sheet of paper in any arrangement. You can rebind the key in Controls.
 - Search for a branch or quest, drag the map and scroll to zoom. Right-click a card to see its objectives and rewards together. Track one quest while you play.
 - Read each objective carefully. Owning an item, breaking a block and crafting an item at a **3×3 crafting table** count separately. A craft in your inventory does not count toward a workbench objective.
 - Claim your reward when the quest is complete. Right-click a loot chest to open it. Progress is personal and saved with the world.
@@ -38,8 +38,8 @@ Give players a choice between technology and magic, then bring the two paths tog
 ## Install or upgrade
 
 1. Back up your world and `config/veilquests`. Stop Minecraft and the server.
-2. Place the same **QuestLoom-1.12.2-0.3.0.jar** in both `mods` folders. Only Forge is required. JEI, ChunkBound and other content mods are optional.
-3. Upgrading from VeilQuests? Replace its JAR. Keep the existing `veilquests` mod ID, directory and saved data. Never load both JARs together.
+2. Place the same **QuestLoom-1.12.2-0.3.1.jar** in both `mods` folders. Only Forge is required. JEI, ChunkBound and other content mods are optional.
+3. When updating, replace the previous JAR and keep the configuration folder and world data. Never load both JARs together.
 
 [Configure chests and build from source](docs/ADMIN.md) · [Example files](examples) · [More screenshots](docs/screenshots) · [Report an issue](https://github.com/matvey19999/QuestLoom/issues)
 

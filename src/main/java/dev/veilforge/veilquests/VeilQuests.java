@@ -11,9 +11,9 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
 
 @Mod(modid = VeilQuests.ID, name = "QuestLoom", version = VeilQuests.VERSION,
-        acceptedMinecraftVersions = "[1.12.2]", dependencies = "required-after:forge@[14.23.5.2860,)", acceptableRemoteVersions = "[0.3.0]")
+        acceptedMinecraftVersions = "[1.12.2]", dependencies = "required-after:forge@[14.23.5.2860,)", acceptableRemoteVersions = "[0.3.1]")
 public final class VeilQuests {
-    public static final String ID = "veilquests", VERSION = "0.3.0";
+    public static final String ID = "veilquests", VERSION = "0.3.1";
     @SidedProxy(clientSide = "dev.veilforge.veilquests.ClientProxy", serverSide = "dev.veilforge.veilquests.CommonProxy")
     public static CommonProxy proxy;
     static QuestService service;
@@ -32,8 +32,8 @@ public final class VeilQuests {
     }
     @Mod.EventHandler public void serverStarting(FMLServerStartingEvent event) {
         event.registerServerCommand(new CommandBase() {
-            @Override public String getName() { return "veilquests"; }
-            @Override public String getUsage(ICommandSender sender) { return "/veilquests"; }
+            @Override public String getName() { return "questloom"; }
+            @Override public String getUsage(ICommandSender sender) { return "/" + getName(); }
             @Override public int getRequiredPermissionLevel() { return 0; }
             @Override public void execute(MinecraftServer server, ICommandSender sender, String[] args) throws CommandException {
                 QuestNetwork.open(getCommandSenderAsPlayer(sender));

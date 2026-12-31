@@ -1,0 +1,28 @@
+[
+  {
+    "id": "prospector",
+    "nameRu": "Старатель",
+    "nameEn": "Prospector",
+    "model": "tinkers",
+    "item": "minecraft:iron_ingot",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:torch",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "aurora",
+    "nameRu": "Северное сияние",
+    "nameEn": "Northern Lights",
+    "model": "custom/aurora",
+    "item": "minecraft:dye",
+    "meta": 4,
+    "max": 3,
+    "fallback": [
+      "minecraft:bread",
+      "minecraft:torch"
+    ]
+  }
+]

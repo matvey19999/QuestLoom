@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+libs/
+.idea/
+*.iml
+*.class
+*.log
+*.py
+local.properties
+.tooling/
+out/
+

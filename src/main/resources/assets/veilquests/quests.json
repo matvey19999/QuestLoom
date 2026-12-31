@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "branches": [
+    {
+      "id": "start",
+      "group": "general",
+      "groupName": "Getting started",
+      "groupNameRu": "Начало и мир",
+      "title": "First steps",
+      "titleRu": "Первые шаги",
+      "icon": {
+        "item": "minecraft:wooden_pickaxe",
+        "meta": 0,
+        "nbt": ""
+      }
+    },
+    {
+      "id": "technology",
+      "group": "technology",
+      "groupName": "Technology",
+      "groupNameRu": "Технологии",
+      "title": "Engineering",
+      "titleRu": "Механизация",
+      "icon": {
+        "item": "minecraft:redstone",
+        "meta": 0,
+        "nbt": ""
+      }
+    },
+    {
+      "id": "magic",
+      "group": "magic",
+      "groupName": "Magic",
+      "groupNameRu": "Магия",
+      "title": "Enchantment",
+      "titleRu": "Зачарование",
+      "icon": {
+        "item": "minecraft:book",
+        "meta": 0,
+        "nbt": ""
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "wood",
+      "branch": "start",
+      "title": "First day",
+      "titleRu": "Первый день",
+      "description": "Break four oak-family logs and gather four logs.",
+      "descriptionRu": "Сломайте четыре блока бревна и соберите четыре бревна.",
+      "item": "ore:logWood",
+      "count": 4,
+      "x": -126,
+      "y": -30,
+      "icon": {
+        "item": "minecraft:log",
+        "meta": 0,
+        "nbt": ""
+      },
+      "objectives": [
+        {
+          "id": "break_logs",
+          "type": "break",
+          "target": "minecraft:log",
+          "meta": -1,
+          "count": 4
+        },
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "ore:logWood",
+          "meta": -1,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "stack": {
+            "item": "minecraft:stick",
+            "meta": 0,
+            "nbt": ""
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "workbench",
+      "branch": "start",
+      "title": "Workbench",
+      "titleRu": "Верстак",
+      "description": "Craft a workbench.",
+      "descriptionRu": "Создайте верстак.",
+      "item": "minecraft:crafting_table",
+      "count": 1,
+      "requires": [
+        "wood"
+      ],
+      "x": 0,
+      "y": -70,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "minecraft:crafting_table",
+          "meta": -1,
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "stone",
+      "branch": "start",
+      "title": "Stone age",
+      "titleRu": "Каменный век",
+      "description": "Craft a stone pickaxe at a crafting table.",
+      "descriptionRu": "Создайте каменную кирку в верстаке.",
+      "item": "minecraft:stone_pickaxe",
+      "count": 1,
+      "requires": [
+        "workbench"
+      ],
+      "x": 125,
+      "y": 0,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "craft",
+          "target": "minecraft:stone_pickaxe",
+          "meta": -1,
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "stack": {
+            "item": "minecraft:torch",
+            "meta": 0,
+            "nbt": ""
+          },
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "branch": "start",
+      "title": "Food supplies",
+      "titleRu": "Запас пищи",
+      "description": "Collect three apples.",
+      "descriptionRu": "Соберите три яблока.",
+      "item": "minecraft:apple",
+      "count": 3,
+      "requires": [
+        "wood"
+      ],
+      "x": -120,
+      "y": 77,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "minecraft:apple",
+          "meta": -1,
+          "count": 3
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "iron",
+      "branch": "technology",
+      "title": "First metal",
+      "titleRu": "Первый металл",
+      "description": "Collect four iron ingots.",
+      "descriptionRu": "Соберите четыре железных слитка.",
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "requires": [
+        "stone"
+      ],
+      "x": 0,
+      "y": -35,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "minecraft:iron_ingot",
+          "meta": -1,
+          "count": 4
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "redstone",
+      "branch": "technology",
+      "title": "Redstone",
+      "titleRu": "Красная пыль",
+      "description": "Collect eight redstone dust.",
+      "descriptionRu": "Соберите восемь единиц красной пыли.",
+      "item": "minecraft:redstone",
+      "count": 8,
+      "requires": [
+        "iron"
+      ],
+      "x": 125,
+      "y": -85,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "minecraft:redstone",
+          "meta": -1,
+          "count": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "circuit",
+      "branch": "technology",
+      "title": "First circuit",
+      "titleRu": "Первая схема",
+      "description": "Craft a repeater.",
+      "descriptionRu": "Создайте повторитель.",
+      "item": "minecraft:repeater",
+      "count": 1,
+      "requires": [
+        "redstone"
+      ],
+      "x": 125,
+      "y": 40,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "craft",
+          "target": "minecraft:repeater",
+          "meta": -1,
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "rail",
+      "branch": "technology",
+      "title": "Railway",
+      "titleRu": "Железная дорога",
+      "description": "Craft sixteen rails.",
+      "descriptionRu": "Создайте шестнадцать рельсов.",
+      "item": "minecraft:rail",
+      "count": 16,
+      "requires": [
+        "iron"
+      ],
+      "x": -125,
+      "y": 65,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "craft",
+          "target": "minecraft:rail",
+          "meta": -1,
+          "count": 16
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "book",
+      "branch": "magic",
+      "title": "Book of knowledge",
+      "titleRu": "Книга знаний",
+      "description": "Craft one book.",
+      "descriptionRu": "Создайте книгу.",
+      "item": "minecraft:book",
+      "count": 1,
+      "requires": [
+        "workbench"
+      ],
+      "x": -105,
+      "y": 0,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "craft",
+          "target": "minecraft:book",
+          "meta": -1,
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "lapis",
+      "branch": "magic",
+      "title": "Blue crystal",
+      "titleRu": "Лазурит",
+      "description": "Collect three lapis lazuli.",
+      "descriptionRu": "Соберите три лазурита.",
+      "item": "minecraft:dye",
+      "meta": 4,
+      "count": 3,
+      "requires": [
+        "book"
+      ],
+      "x": 20,
+      "y": -70,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "collect",
+          "target": "minecraft:dye",
+          "meta": 4,
+          "count": 3
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "enchant",
+      "branch": "magic",
+      "title": "Enchanting",
+      "titleRu": "Зачарование",
+      "description": "Create an enchanting table.",
+      "descriptionRu": "Создайте стол зачарований.",
+      "item": "minecraft:enchanting_table",
+      "count": 1,
+      "requires": [
+        "lapis"
+      ],
+      "x": 115,
+      "y": 65,
+      "objectives": [
+        {
+          "id": "main",
+          "type": "craft",
+          "target": "minecraft:enchanting_table",
+          "meta": -1,
+          "count": 1
+        }
+      ],
+      "rewards": []
+    }
+  ]
+}

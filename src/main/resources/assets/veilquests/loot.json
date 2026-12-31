@@ -1,0 +1,322 @@
+[
+  {
+    "id": "supply",
+    "item": "minecraft:bread",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:bread",
+      "minecraft:apple"
+    ]
+  },
+  {
+    "id": "woodland",
+    "item": "minecraft:log",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:log",
+      "minecraft:stick"
+    ]
+  },
+  {
+    "id": "tinkers",
+    "item": "tconstruct:materials",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:cobblestone",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "harvest",
+    "item": "minecraft:wheat",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:wheat",
+      "minecraft:wheat_seeds"
+    ]
+  },
+  {
+    "id": "ocean",
+    "item": "minecraft:fish",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:sand",
+      "minecraft:clay_ball"
+    ]
+  },
+  {
+    "id": "jaopca",
+    "item": "jaopca:dust.amber",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:cobblestone"
+    ]
+  },
+  {
+    "id": "nether",
+    "item": "minecraft:quartz",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:torch"
+    ]
+  },
+  {
+    "id": "treasure",
+    "item": "minecraft:gold_nugget",
+    "meta": 0,
+    "max": 3,
+    "fallback": [
+      "minecraft:bread",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "osmium",
+    "item": "mekanism:ingot",
+    "meta": 1,
+    "max": 2,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:cobblestone"
+    ]
+  },
+  {
+    "id": "circuit",
+    "item": "mekanism:enrichedalloy",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:torch",
+      "minecraft:stick"
+    ]
+  },
+  {
+    "id": "thermal",
+    "item": "thermalfoundation:material",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:clay_ball"
+    ]
+  },
+  {
+    "id": "industrial",
+    "item": "industrialupgrade:crafting_elements",
+    "meta": 320,
+    "max": 2,
+    "fallback": [
+      "minecraft:cobblestone",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "dark_steel",
+    "item": "enderio:item_alloy_ingot",
+    "meta": 6,
+    "max": 2,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:torch"
+    ]
+  },
+  {
+    "id": "me_network",
+    "item": "appliedenergistics2:material",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:sand",
+      "minecraft:cobblestone"
+    ]
+  },
+  {
+    "id": "superconductor",
+    "item": "crazyae:material",
+    "meta": 0,
+    "max": 1,
+    "fallback": [
+      "minecraft:torch",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "apiary",
+    "item": "forestry:honey_drop",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:apple",
+      "minecraft:wheat"
+    ]
+  },
+  {
+    "id": "petal",
+    "item": "botania:petal",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:wheat_seeds",
+      "minecraft:apple"
+    ]
+  },
+  {
+    "id": "mana",
+    "item": "botania:manaresource",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:stick",
+      "minecraft:log"
+    ]
+  },
+  {
+    "id": "thaumic",
+    "item": "thaumcraft:amber",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:clay_ball",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "void",
+    "item": "thaumcraft:ingot",
+    "meta": 1,
+    "max": 2,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:stick"
+    ]
+  },
+  {
+    "id": "blood",
+    "item": "bloodmagic:slate",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:bread",
+      "minecraft:apple"
+    ]
+  },
+  {
+    "id": "ritual",
+    "item": "bloodmagic:slate",
+    "meta": 1,
+    "max": 2,
+    "fallback": [
+      "minecraft:torch",
+      "minecraft:log"
+    ]
+  },
+  {
+    "id": "elf",
+    "item": "botania:manaresource",
+    "meta": 7,
+    "max": 2,
+    "fallback": [
+      "minecraft:apple",
+      "minecraft:stick"
+    ]
+  },
+  {
+    "id": "relic",
+    "item": "thaumcraft:ingot",
+    "meta": 0,
+    "max": 2,
+    "fallback": [
+      "minecraft:clay_ball",
+      "minecraft:sand"
+    ]
+  },
+  {
+    "id": "wyvern",
+    "item": "draconicevolution:draconium_dust",
+    "meta": 0,
+    "max": 1,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:torch"
+    ]
+  },
+  {
+    "id": "dragon",
+    "item": "draconicevolution:draconium_ingot",
+    "meta": 0,
+    "max": 1,
+    "fallback": [
+      "minecraft:torch",
+      "minecraft:cobblestone"
+    ]
+  },
+  {
+    "id": "chaos",
+    "item": "draconicevolution:draconium_dust",
+    "meta": 0,
+    "max": 1,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:log"
+    ]
+  },
+  {
+    "id": "neutronium",
+    "item": "avaritia:resource",
+    "meta": 2,
+    "max": 1,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:cobblestone"
+    ]
+  },
+  {
+    "id": "crystal_matrix",
+    "item": "avaritia:resource",
+    "meta": 0,
+    "max": 1,
+    "fallback": [
+      "minecraft:sand",
+      "minecraft:coal"
+    ]
+  },
+  {
+    "id": "infinity",
+    "item": "avaritia:resource",
+    "meta": 3,
+    "max": 1,
+    "fallback": [
+      "minecraft:bread",
+      "minecraft:torch"
+    ]
+  },
+  {
+    "id": "singularity",
+    "item": "avaritia:resource",
+    "meta": 2,
+    "max": 1,
+    "fallback": [
+      "minecraft:coal",
+      "minecraft:sand"
+    ]
+  },
+  {
+    "id": "quantum",
+    "item": "appliedenergistics2:material",
+    "meta": 2,
+    "max": 1,
+    "fallback": [
+      "minecraft:clay_ball",
+      "minecraft:cobblestone"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "veilquests",
+    "name": "QuestLoom",
+    "description": "Quest book, in-game editor and customizable 3D loot chests for Minecraft 1.12.2.",
+    "version": "0.3.0",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "matvey19999"
+    ],
+    "dependencies": [],
+    "url": "https://github.com/matvey19999"
+  }
+]
